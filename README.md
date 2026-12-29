@@ -28,6 +28,6 @@
 
 ### 📫 Contato
 
-- **LinkedIn:** [linkedin.com/in/matheus-silva-80a74b291](https://www.linkedin.com/in/matheus-silva-80a74b291)
-- **E-mail:** moreira_matheus@ufg.br
+- **LinkedIn:** [linkedin.com/in/matheus-slvmr](https://www.linkedin.com/in/matheus-slvmr)
+- **E-mail:** moreira_matheus@discente.ufg.br
 - **SaaS em produção:** [usecortemarcado.com.br](https://usecortemarcado.com.br)
